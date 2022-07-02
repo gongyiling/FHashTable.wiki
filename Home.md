@@ -8,7 +8,7 @@ rehash的过程如下(rehash)：
 2. malloc一个新数组给到m_entries。
 3. 调用build_tree在这个数组上构建一颗完美平衡二叉树，root节点的下标给到m_root。
 4. old_table里的每一个元素插入到新表中。
-5. 完成rehash
+5. rehash完成。
 
 插入过程如下(insert_index_no_check)：
 1. 通过index找到当前bucket所在的节点e。
